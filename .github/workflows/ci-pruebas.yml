@@ -1,0 +1,25 @@
+name: Pipeline de CI - Pruebas Unitarias
+
+on:
+  pull_request:
+    branches: [ main, master, dev ]
+
+jobs:
+  ejecutar-pruebas:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Copiar código del repositorio
+      uses: actions/checkout@v4
+
+    - name: Configurar Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        cache: 'npm'
+
+    - name: Instalar dependencias
+      run: npm install
+
+    - name: Correr Pruebas Unitarias
+      run: npm test
