@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía StockMaster - Diseño de Software</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .gradient-bg {
+            background: radial-gradient(circle at top right, rgba(30, 41, 59, 0.98), rgba(15, 23, 42, 1));
+        }
+        .card-glow {
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="gradient-bg text-slate-100 min-h-screen antialiased selection:bg-teal-500 selection:text-slate-900 pb-16">
+
+    <!-- Header / Banner de Universidad -->
+    <header class="relative overflow-hidden border-b border-slate-800 bg-slate-900/50 backdrop-blur-md">
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#0f172a_1px,transparent_1px),linear-gradient(to_bottom,#0f172a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-40"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 relative z-10">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-teal-400 text-sm font-semibold mb-4">
+                        <i class="fa-solid fa-graduation-cap"></i> Universidad Continental
+                    </div>
+                    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight bg-gradient-to-r from-white via-slate-200 to-teal-400 bg-clip-text text-transparent">
+                        StockMaster-System
+                    </h1>
+                    <p class="text-lg text-slate-400 mt-2 font-medium">
+                        Infografía del Proyecto de Diseño de Software • Cusco, Perú
+                    </p>
+                </div>
+                
+                <div class="bg-slate-800/80 rounded-2xl p-5 border border-slate-700/50 card-glow max-w-sm">
+                    <div class="text-xs uppercase tracking-wider text-teal-400 font-bold mb-2">Equipo de Desarrollo</div>
+                    <ul class="space-y-1.5 text-sm text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-user-astronaut text-teal-500"></i> Andrade Challanca Alexander (100%)</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-user-astronaut text-teal-500"></i> Huisa Tapia Isai David (100%)</li>
+                    </ul>
+                    <div class="mt-3 pt-3 border-t border-slate-700/60 text-xs text-slate-400 flex justify-between">
+                        <span>Docente: Hugo Espetia H.</span>
+                        <span class="font-bold text-slate-300">NRC: 23184</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
+        
+        <!-- Tarjetas de Estadísticas / Resumen del Proyecto -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
+            <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800/80 card-glow flex items-center gap-5">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-teal-500 to-emerald-600 flex items-center justify-center text-slate-900 text-xl font-bold">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Enfoque UX</div>
+                    <div class="text-lg font-bold text-white">AI-Augmented</div>
+                </div>
+            </div>
+            
+            <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800/80 card-glow flex items-center gap-5">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white text-xl font-bold">
+                    <i class="fa-solid fa-diagram-project"></i>
+                </div>
+                <div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Gobernanza</div>
+                    <div class="text-lg font-bold text-white">SDD Estructurado</div>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800/80 card-glow flex items-center gap-5">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center text-white text-xl font-bold">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Auditoría IA</div>
+                    <div class="text-lg font-bold text-white">Human-in-the-Loop</div>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800/80 card-glow flex items-center gap-5">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-orange-500 to-rose-600 flex items-center justify-center text-white text-xl font-bold">
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                </div>
+                <div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Despliegue</div>
+                    <div class="text-lg font-bold text-white">Vercel (CI/CD)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secciones de Fases -->
+        <div class="space-y-12">
+            
+            <!-- FASE 1: DESIGN THINKING (AI-AUGMENTED) -->
+            <section class="bg-slate-900/40 border border-slate-800/80 rounded-3xl p-6 md:p-8 card-glow">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-teal-500/20 text-teal-400 border border-teal-500/30">Fase 1</span>
+                    <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-brain text-teal-400"></i> Design Thinking Co-Asistido por IA
+                    </h2>
+                </div>
+                
+                <p class="text-slate-300 text-sm md:text-base max-w-4xl mb-8 leading-relaxed">
+                    Uso estratégico de modelos de lenguaje masivo (LLMs) para expandir los límites creativos durante la ideación, identificando riesgos atípicos y validando hipótesis de valor de manera empírica.
+                </p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Tarjeta 1.1: Brainstorming -->
+                    <div class="bg-slate-950/60 rounded-2xl p-6 border border-slate-800/80 hover:border-teal-500/30 transition-all duration-300">
+                        <div class="w-10 h-10 rounded-lg bg-teal-500/10 flex items-center justify-center text-teal-400 mb-4">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">1.1. Brainstorming con IA</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Sesiones guiadas por prompts avanzados para generar múltiples propuestas de valor y analizar la viabilidad del control de desabastecimiento en tiempo real.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta 1.2: Casos Extremos -->
+                    <div class="bg-slate-950/60 rounded-2xl p-6 border border-slate-800/80 hover:border-teal-500/30 transition-all duration-300">
+                        <div class="w-10 h-10 rounded-lg bg-teal-500/10 flex items-center justify-center text-teal-400 mb-4">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">1.2. Casos de Uso Extremos</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Simulación de picos masivos de transacciones, desconexiones intermitentes de red y gestión de inventarios con productos altamente perecederos o dinámicos.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta 1.3: Validación de Hipótesis -->
+                    <div class="bg-slate-950/60 rounded-2xl p-6 border border-slate-800/80 hover:border-teal-500/30 transition-all duration-300">
+                        <div class="w-10 h-10 rounded-lg bg-teal-500/10 flex items-center justify-center text-teal-400 mb-4">
+                            <i class="fa-solid fa-vial"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">1.3. Validación de Hipótesis</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Contraste de premisas técnicas y operativas del usuario final, optimizando la experiencia y asegurando que las alertas de stock cubran las necesidades reales de la operación.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FASE 2: ENFOQUE SDD (SOFTWARE DESIGN DOCUMENT) -->
+            <section class="bg-slate-900/40 border border-slate-800/80 rounded-3xl p-6 md:p-8 card-glow">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-indigo-500/20 text-indigo-400 border border-indigo-500/30">Fase 2</span>
+                    <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-file-code text-indigo-400"></i> Enfoque SDD & Arquitectura
+                    </h2>
+                </div>
+
+                <p class="text-slate-300 text-sm md:text-base max-w-4xl mb-8 leading-relaxed">
+                    Formalización técnica de la arquitectura bajo el estándar del Software Design Document (SDD). Se definieron los flujos, el comportamiento de los componentes del sistema y el modelo de datos.
+                </p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Arquitectura del Sistema -->
+                    <div class="bg-slate-950/40 border border-slate-800 rounded-2xl p-6">
+                        <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-cubes text-teal-400 text-sm"></i> Arquitectura del Sistema
+                        </h3>
+                        
+                        <!-- Mini Diagrama Arquitectura -->
+                        <div class="space-y-4 text-xs font-mono">
+                            <div class="bg-slate-900 p-3 rounded-xl border border-teal-500/20 text-center relative">
+                                <span class="text-teal-400 font-bold block">CLIENTE / CAPA PRESENTACIÓN</span>
+                                <span class="text-slate-400">UI Reactiva Dashboard (HTML, Tailwind CSS)</span>
+                                <div class="absolute left-1/2 -bottom-4 -translate-x-1/2 text-teal-400"><i class="fa-solid fa-arrow-down"></i></div>
+                            </div>
+                            <div class="h-2"></div>
+                            <div class="bg-slate-900 p-3 rounded-xl border border-indigo-500/20 text-center relative">
+                                <span class="text-indigo-400 font-bold block">CAPA DE NEGOCIO / IA-AUGMENTED</span>
+                                <span class="text-slate-400">Controladores de Lógica (Filtros de Alerta, Validaciones)</span>
+                                <div class="absolute left-1/2 -bottom-4 -translate-x-1/2 text-indigo-400"><i class="fa-solid fa-arrows-up-down"></i></div>
+                            </div>
+                            <div class="h-2"></div>
+                            <div class="bg-slate-900 p-3 rounded-xl border border-purple-500/20 text-center">
+                                <span class="text-purple-400 font-bold block">DATOS (PERSISTENCIA Y APIS)</span>
+                                <span class="text-slate-400">Base de Datos Estructurada (SQLite / SQL Server)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Diseño de Datos -->
+                    <div class="bg-slate-950/40 border border-slate-800 rounded-2xl p-6">
+                        <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-database text-teal-400 text-sm"></i> Diseño Teórico del Modelo de Datos
+                        </h3>
+                        <p class="text-slate-400 text-xs leading-relaxed mb-4">
+                            Estructura optimizada orientada a la consistencia transaccional, con el fin de evitar la redundancia de stock e inconsistencias lógicas en despachos masivos.
+                        </p>
+                        <div class="bg-slate-900/80 p-4 rounded-xl font-mono text-[11px] text-teal-300 border border-slate-700/60">
+                            <span class="text-slate-500">// Restricción de Negocio Crítica</span><br>
+                            <span class="text-purple-400">IF</span> (producto.stockActual &lt;= producto.stockMinimo) {<br>
+                            &nbsp;&nbsp;dispararAlertaRojaDashboard();<br>
+                            }<br>
+                            <span class="text-purple-400">IF</span> (producto.stockActual &lt; 0) {<br>
+                            &nbsp;&nbsp;bloquearTransaccion(<span class="text-amber-400">"Stock insuficiente"</span>);<br>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FASE 3: ENTREGABLES TÉCNICOS & IA GENERATIVA -->
+            <section class="bg-slate-900/40 border border-slate-800/80 rounded-3xl p-6 md:p-8 card-glow">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-purple-500/20 text-purple-400 border border-purple-500/30">Fase 3</span>
+                    <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-gears text-purple-400"></i> Entregables Técnicos Clave
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 xl:grid-cols-3 gap-8">
+                    
+                    <!-- Prompt Log -->
+                    <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="text-base font-bold text-white">Registro de Prompts</h3>
+                                <span class="text-xs bg-cyan-500/10 text-cyan-400 px-2 py-0.5 rounded border border-cyan-500/20">Prompt Log</span>
+                            </div>
+                            <p class="text-slate-400 text-xs mb-4 leading-relaxed">
+                                Configuración avanzada de <strong>System Prompts</strong> en Google AI Studio y Claude utilizando técnicas como plantillas dinámicas y ejemplos <strong>Few-Shot</strong> para controlar el comportamiento preciso del código generado.
+                            </p>
+                        </div>
+                        <div class="bg-slate-900 p-3 rounded-lg border border-slate-800 text-xs font-mono text-slate-300">
+                            <span class="text-teal-400">"You are an expert DB architect. Generate optimized NoSQL structure..."</span>
+                        </div>
+                    </div>
+
+                    <!-- Sitemap & UX AI-Driven -->
+                    <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="text-base font-bold text-white">Sitemap & UX</h3>
+                                <span class="text-xs bg-purple-500/10 text-purple-400 px-2 py-0.5 rounded border border-purple-500/20">Figma / Stitch</span>
+                            </div>
+                            <p class="text-slate-400 text-xs mb-4 leading-relaxed">
+                                Arquitectura de la información estructurada mediante árboles de decisión sugeridos por LLMs. Se diseñó el prototipo funcional en Figma utilizando copywriting persuasivo e inclusivo automatizado.
+                            </p>
+                        </div>
+                        <div class="flex gap-2 text-[10px] text-center font-mono">
+                            <span class="flex-1 bg-slate-900 py-1.5 px-2 rounded border border-slate-800 text-slate-300">Login</span>
+                            <span class="flex-1 bg-teal-500/10 py-1.5 px-2 rounded border border-teal-500/20 text-teal-400 font-bold">Dashboard</span>
+                            <span class="flex-1 bg-slate-900 py-1.5 px-2 rounded border border-slate-800 text-slate-300">Reportes</span>
+                        </div>
+                    </div>
+
+                    <!-- Auditoría y CD -->
+                    <div class="bg-slate-950/50 border border-slate-800/80 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="text-base font-bold text-white">Gobernanza & CD</h3>
+                                <span class="text-xs bg-emerald-500/10 text-emerald-400 px-2 py-0.5 rounded border border-emerald-500/20">Human-in-the-Loop</span>
+                            </div>
+                            <p class="text-slate-400 text-xs mb-4 leading-relaxed">
+                                <strong>Code Review:</strong> Detección de error crítico de stock negativo y blindaje con condicionales lógicos. Despliegue automatizado directo a producción vía <strong>GitHub y Vercel</strong>.
+                            </p>
+                        </div>
+                        <div class="bg-emerald-950/30 text-emerald-400 p-2.5 rounded-lg border border-emerald-500/20 text-[11px] font-mono">
+                            <i class="fa-solid fa-circle-check"></i> Despliegue exitoso en Vercel
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- DIAGRAMA ENTIDAD RELACIÓN (DER) OPTIMIZADO -->
+            <section class="bg-slate-900/40 border border-slate-800/80 rounded-3xl p-6 md:p-8 card-glow">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+                    <div>
+                        <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                            <i class="fa-solid fa-diagram-nested text-emerald-400"></i> Diagrama de Base de Datos StockMaster
+                        </h2>
+                        <p class="text-slate-400 text-xs md:text-sm mt-1">
+                            Modelo relacional optimizado sin redundancias lógicas, con control estricto de integridad.
+                        </p>
+                    </div>
+                    <span class="self-start md:self-auto text-xs font-mono font-semibold px-3 py-1 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                        Diagrama DER Validado por IA
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 relative">
+                    
+                    <!-- Tabla Categoría -->
+                    <div class="bg-slate-950/70 rounded-2xl border border-slate-800 overflow-hidden shadow-xl">
+                        <div class="bg-gradient-to-r from-emerald-600 to-teal-600 px-4 py-2.5 text-xs font-mono font-bold text-slate-900 flex justify-between items-center">
+                            <span>CATEGORIAS</span>
+                            <i class="fa-solid fa-folder-open"></i>
+                        </div>
+                        <div class="p-4 font-mono text-xs text-slate-300 divide-y divide-slate-800/50">
+                            <div class="py-2 flex justify-between"><span class="text-teal-400 font-bold">id_categoria (PK)</span> <span class="text-slate-500">INT</span></div>
+                            <div class="py-2 flex justify-between"><span>nombre</span> <span class="text-slate-500">VARCHAR(100)</span></div>
+                            <div class="py-2 flex justify-between"><span>descripcion</span> <span class="text-slate-500">TEXT</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Tabla Producto -->
+                    <div class="bg-slate-950/70 rounded-2xl border border-teal-500/30 overflow-hidden shadow-2xl relative lg:scale-105 z-10">
+                        <div class="bg-gradient-to-r from-teal-500 to-indigo-600 px-4 py-2.5 text-xs font-mono font-bold text-slate-900 flex justify-between items-center">
+                            <span>PRODUCTOS</span>
+                            <span class="bg-white/20 text-[9px] px-1.5 py-0.5 rounded text-white font-mono">Tabla Core</span>
+                        </div>
+                        <div class="p-4 font-mono text-xs text-slate-300 divide-y divide-slate-800/50">
+                            <div class="py-2 flex justify-between"><span class="text-teal-400 font-bold">id_producto (PK)</span> <span class="text-slate-500">INT</span></div>
+                            <div class="py-2 flex justify-between"><span class="text-indigo-400">id_categoria (FK)</span> <span class="text-slate-500">INT</span></div>
+                            <div class="py-2 flex justify-between"><span>nombre</span> <span class="text-slate-500">VARCHAR(150)</span></div>
+                            <div class="py-2 flex justify-between"><span>codigo_barra</span> <span class="text-slate-500">VARCHAR(50)</span></div>
+                            <div class="py-2 flex justify-between"><span class="text-amber-400 font-semibold">stock_actual</span> <span class="text-slate-500">INT</span></div>
+                            <div class="py-2 flex justify-between"><span class="text-red-400 font-semibold">stock_minimo</span> <span class="text-slate-500">INT</span></div>
+                            <div class="py-2 flex justify-between"><span>precio</span> <span class="text-slate-500">DECIMAL(10,2)</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Tabla Detalle Transacción -->
+                    <div class="bg-slate-950/70 rounded-2xl border border-slate-800 overflow-hidden shadow-xl">
+                        <div class="bg-gradient-to-r from-indigo-600 to-purple-600 px-4 py-2.5 text-xs font-mono font-bold text-slate-900 flex justify-between items-center">
+                            <span>KARDEX / TRANSACCIONES</span>
+                            <i class="fa-solid fa-list-check"></i>
+                        </div>
+                        <div class="p-4 font-mono text-xs text-slate-300 divide-y divide-slate-800/50">
+                            <div class="py-2 flex justify-between"><span class="text-teal-400 font-bold">id_kardex (PK)</span> <span class="text-slate-500">INT</span></div>
+                            <div class="py-2 flex justify-between"><span class="text-indigo-400">id_producto (FK)</span> <span class="text-slate-500">INT</span></div>
+                            <div class="py-2 flex justify-between"><span>tipo_movimiento</span> <span class="text-slate-500">VARCHAR(10)</span></div>
+                            <div class="py-2 flex justify-between"><span>cantidad</span> <span class="text-slate-500">INT</span></div>
+                            <div class="py-2 flex justify-between"><span>fecha_registro</span> <span class="text-slate-500">TIMESTAMP</span></div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- VISTA INTERACTIVA DE SIMULACIÓN DE CÓDIGO & AUDITORÍA -->
+            <section class="bg-slate-900/40 border border-slate-800/80 rounded-3xl p-6 md:p-8 card-glow">
+                <h2 class="text-2xl font-bold text-white mb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved text-amber-400"></i> Code Audit & Sandbox Interactivo (Human-in-the-Loop)
+                </h2>
+                <p class="text-slate-400 text-sm mb-6 max-w-3xl">
+                    Prueba cómo el equipo solucionó la falla crítica detectada en el código generado por IA. Al presionar los botones, puedes observar cómo se aplica la lógica de prevención para evitar el stock negativo.
+                </p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                    <!-- Simulador Visual -->
+                    <div class="lg:col-span-5 bg-slate-950/80 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs uppercase tracking-widest text-teal-400 font-bold block mb-4">Mesa de Pruebas</span>
+                            
+                            <!-- Producto Card -->
+                            <div class="bg-slate-900 rounded-xl p-5 border border-slate-700/50">
+                                <div class="flex justify-between items-start mb-3">
+                                    <div>
+                                        <h4 class="text-base font-bold text-white" id="prod-name">Laptop HP Pavilion</h4>
+                                        <p class="text-xs text-slate-400">Categoría: Tecnología</p>
+                                    </div>
+                                    <span class="text-xs px-2 py-1 rounded bg-rose-500/20 text-rose-400 font-mono font-semibold" id="stock-alerta-badge">
+                                        ¡Reabastecer!
+                                    </span>
+                                </div>
+                                
+                                <div class="grid grid-cols-2 gap-4 my-4">
+                                    <div class="bg-slate-950/60 p-3 rounded-lg border border-slate-800 text-center">
+                                        <span class="text-[10px] text-slate-500 block uppercase font-bold">Stock Actual</span>
+                                        <span class="text-2xl font-extrabold text-white" id="stock-actual-val">4</span>
+                                    </div>
+                                    <div class="bg-slate-950/60 p-3 rounded-lg border border-slate-800 text-center">
+                                        <span class="text-[10px] text-slate-500 block uppercase font-bold">Mínimo Permitido</span>
+                                        <span class="text-2xl font-extrabold text-teal-400">5</span>
+                                    </div>
+                                </div>
+
+                                <!-- Mensaje de Error / Estado -->
+                                <div class="h-8 flex items-center justify-center">
+                                    <p id="sim-message" class="text-xs text-rose-400 font-semibold hidden">
+                                        <i class="fa-solid fa-ban"></i> ¡No es posible restar stock menor a 0!
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Botones de Control -->
+                        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                            <button onclick="changeStock(1)" class="flex-1 bg-slate-800 hover:bg-slate-700 active:scale-95 text-white py-2 px-4 rounded-xl text-xs font-semibold border border-slate-700 transition-all flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-plus text-teal-400"></i> Añadir Existencia (+1)
+                            </button>
+                            <button onclick="changeStock(-1)" class="flex-1 bg-rose-600 hover:bg-rose-500 active:scale-95 text-white py-2 px-4 rounded-xl text-xs font-semibold transition-all flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-minus"></i> Despachar (-1)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Código Fuente Auditado -->
+                    <div class="lg:col-span-7 bg-slate-950/80 border border-slate-800 rounded-2xl overflow-hidden flex flex-col">
+                        <div class="bg-slate-900 px-4 py-2 border-b border-slate-800 flex items-center justify-between">
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                                <span class="w-3 h-3 rounded-full bg-amber-500"></span>
+                                <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
+                                <span class="text-xs font-mono text-slate-400 ml-2">App.js / Refactored Logic</span>
+                            </div>
+                            <span class="text-xs text-teal-400 font-mono">JS / AI + Human Audit</span>
+                        </div>
+                        <div class="p-5 font-mono text-xs md:text-sm text-slate-300 overflow-x-auto flex-1 leading-relaxed">
+<pre class="text-slate-400"><span class="text-slate-500">// Auditoría Aplicada: Solución de Error Crítico de Existencias</span>
+<span class="text-indigo-400">function</span> <span class="text-teal-400">despacharProducto</span>(producto) {
+  <span class="text-slate-500">// 1. El código generado inicialmente reducía a negativos: (producto.stockActual--)</span>
+  <span class="text-slate-500">// 2. Código Blindado con control de parada humano:</span>
+  
+  <span class="text-purple-400">if</span> (producto.stockActual > <span class="text-amber-500">0</span>) {
+    producto.stockActual--;
+    <span class="text-teal-400">console</span>.<span class="text-teal-300">log</span>(<span class="text-emerald-400">"Despacho exitoso"</span>);
+  } <span class="text-purple-400">else</span> {
+    <span class="text-teal-400">console</span>.<span class="text-amber-400">warn</span>(<span class="text-rose-400">"Operación bloqueada para prevenir valores negativos."</span>);
+    <span class="text-purple-400">return</span> <span class="text-indigo-400">false</span>;
+  }
+}</pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer de la Infografía -->
+    <footer class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 text-center text-slate-500 text-xs">
+        <p>© 2026 StockMaster. Diseñado por Andrade Challanca A. y Huisa Tapia I. D.</p>
+        <p class="mt-1">Curso: Diseño de Software • Docente: Hugo Espetia Huamanga • Universidad Continental</p>
+    </footer>
+
+    <!-- Script de Simulación Interactiva -->
+    <script>
+        let stockActual = 4;
+        const stockMinimo = 5;
+
+        function updateUI() {
+            const stockValEl = document.getElementById('stock-actual-val');
+            const alertBadge = document.getElementById('stock-alerta-badge');
+            const simMessage = document.getElementById('sim-message');
+
+            stockValEl.textContent = stockActual;
+
+            // Control de Alerta de Desabastecimiento
+            if (stockActual <= stockMinimo) {
+                alertBadge.classList.remove('hidden');
+                alertBadge.textContent = "¡Reabastecer!";
+                alertBadge.className = "text-xs px-2 py-1 rounded bg-rose-500/20 text-rose-400 font-mono font-semibold";
+            } else {
+                alertBadge.textContent = "Stock Seguro";
+                alertBadge.className = "text-xs px-2 py-1 rounded bg-emerald-500/20 text-emerald-400 font-mono font-semibold";
+            }
+
+            // Ocultar mensaje de advertencia por defecto al actualizar
+            if (stockActual > 0) {
+                simMessage.classList.add('hidden');
+            }
+        }
+
+        function changeStock(amount) {
+            const simMessage = document.getElementById('sim-message');
+            if (amount === -1 && stockActual === 0) {
+                // Previene stock negativo (Auditoría de código)
+                simMessage.classList.remove('hidden');
+                return;
+            }
+            
+            stockActual += amount;
+            updateUI();
+        }
+
+        // Inicialización de la UI
+        updateUI();
+    </script>
+</body>
+</html>
